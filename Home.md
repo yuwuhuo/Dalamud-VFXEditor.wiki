@@ -1,0 +1,1 @@
+安装详情请见 [README](https://github.com/0ceal0t/Dalamud-VFXEditor)
